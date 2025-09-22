@@ -1,0 +1,75 @@
+/* CSS untuk Form */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 30px auto;
+  background: white;
+  color: #333;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.verification-box {
+  margin-top: 5px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  color: #555;
+  font-size: 14px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.verification-box.valid {
+  border-color: green;
+  background-color: #e6fce6;
+  color: green;
+}
+
+.verification-box.invalid {
+  border-color: red;
+  background-color: #ffe6e6;
+  color: red;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  background-color: #2575fc;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1a5edb;
+}

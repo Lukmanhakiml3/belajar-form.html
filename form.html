@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Belajar FORM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="#">
+    <h1>Form Daftar</h1>
+    <label for="email">Email</label>
+    <input type="text" id="email" placeholder="masukin email"/>
+
+    <form action="#">
+    <label for="username">username</label>
+    <input type="text" id="username" placeholder="masukin username"/>
+
+    <label for="gender">Pilih Kelamin</label>
+    <select name="gender" id="gender">
+        <option value="#">pilih gender</option>
+        <option value="laki-laki">cowok</option>
+        <option value="perempuan">cewek</option>
+    </select>
+
+    <form action="#">
+    <label for="password">Password</label>
+    <input type="text" id="password" placeholder="masukkin kode password"/>
+    
+    <form action="#">
+    <label for="birthday">Birthday:</label>
+    <input type="date" id="birthday" placeholder="birthday"/>
+
+    <div class="form-group">
+  <label>Nomor Telepon</label>
+  <input
+    type="tel"
+    id="phone"
+    placeholder="misal085137535918"
+    pattern="phone"
+    required
+  />
+  <div id="phone-verification" class="verification-box">
+    Verifikasi
+  </div>
+</div>
+
+    <button type="submit">submit</button>
+</form>
+</body>
+</html>

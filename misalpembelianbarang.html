@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Beli Barang</title>
+  <link rel="stylesheet" href="misalpembelianbarang.css">
+</head>
+<body>
+<!-- FORM PEMBELIAN BARANG -->
+<section class="form-container">
+  <h2>Form Pembelian Barang</h2>
+  <form>
+    <div class="form-group">
+      <label>Nama Depan</label>
+      <input type="text" placeholder="Masukkan nama depan" />
+    </div>
+    <div class="form-group">
+      <label>Nama Belakang</label>
+      <input type="text" placeholder="Masukkan nama belakang" />
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="Masukkan email" />
+    </div>
+<div class="form-group">
+  <label>Nomor Telepon</label>
+  <input
+    type="tel"
+    id="phone"
+    placeholder="08xxxxxxxx"
+    pattern="#"
+    required
+  />
+  <div id="phone-verification" class="verification-box">
+    Verifikasi
+  </div>
+</div>
+
+    </div>
+    <div class="form-group">
+      <label>Jenis Pembelian</label>
+      <select>
+        <option value="sepatu">Sepatu</option>
+        <option value="baju">Baju</option>
+        <option value="kaos">Kaos</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Tanggal Pembelian</label>
+      <input type="date" />
+    </div>
+    <div class="form-group">
+      <label>Harga</label>
+      <input type="number" placeholder="Masukkan harga" />
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+</body>
+</html>
