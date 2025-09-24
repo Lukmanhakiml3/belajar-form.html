@@ -1,0 +1,31 @@
+from PIL import Image, ImageDraw, ImageFont
+
+# Buka gambar template dan foto kamu
+template_img = Image.open("template.jpg").convert("RGBA")  # Ganti nama file sesuai
+photo_img = Image.open("foto_lukman.jpg").convert("RGBA")  # Ganti nama file sesuai
+
+# Ubah ukuran foto profil
+profile_size = (260, 260)
+photo_img = photo_img.resize(profile_size)
+
+# Buat bentuk lingkaran untuk foto
+mask = Image.new('L', profile_size, 0)
+draw = ImageDraw.Draw(mask)
+draw.ellipse((0, 0, profile_size[0], profile_size[1]), fill=255)
+
+# Tempelkan foto ke template
+template_img.paste(photo_img, (100, 100), mask)
+
+# Tambahkan teks
+draw = ImageDraw.Draw(template_img)
+font_large = ImageFont.truetype("arialbd.ttf", 50)      # Ganti font path sesuai OS kamu
+font_medium = ImageFont.truetype("arial.ttf", 36)
+font_small = ImageFont.truetype("arial.ttf", 28)
+
+draw.text((430, 100), "Lukman Hakim Luki", font=font_large, fill="white")
+draw.text((430, 180), "Followers: Rahasia", font=font_medium, fill="white")
+draw.text((430, 240), "Profil pribadi", font=font_small, fill="white")
+
+# Simpan atau tampilkan hasilnya
+template_img.show()
+template_img.save("hasil_instagram_card.png")

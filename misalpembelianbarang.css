@@ -11,10 +11,10 @@ body {
   max-width: 500px;
   margin: 30px auto;
   background: white;
-  color: #333;
+  color: #171dcb;
   border-radius: 10px;
   padding: 30px;
-  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  box-shadow: 0 0 20px rgba(234, 220, 29, 0.2);
 }
 
 .form-group {
@@ -61,8 +61,8 @@ body {
 
 button {
   width: 100%;
-  background-color: #2575fc;
-  color: white;
+  background-color: #a9b048;
+  color: rgb(254, 254, 254);
   padding: 12px;
   font-size: 16px;
   border: none;
@@ -71,5 +71,5 @@ button {
 }
 
 button:hover {
-  background-color: #1a5edb;
+  background-color: #555;
 }
